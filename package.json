@@ -1,0 +1,37 @@
+{
+  "name": "wazuh.js",
+  "version": "0.1.0",
+  "description": "Offline Wazuh ruleset engine in JavaScript: predecoders, decoders, rules, SCA and log analysis.",
+  "main": "wazuh.js",
+  "browser": "wazuh.js",
+  "unpkg": "wazuh.js",
+  "jsdelivr": "wazuh.js",
+  "exports": {
+    ".": "./wazuh.js",
+    "./wazuh_data.json": "./wazuh_data.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "wazuh.js",
+    "wazuh_data.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/wazuh.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "wazuh",
+    "ruleset",
+    "decoder",
+    "predecoder",
+    "rules",
+    "siem",
+    "security",
+    "log-analysis"
+  ],
+  "license": "MIT"
+}
